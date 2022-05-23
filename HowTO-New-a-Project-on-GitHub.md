@@ -3,6 +3,7 @@
     1. `General`
         1. Enable `Wikis` with `Restrict editing to collaborators only` enabled
         1. Enable `Issues`
+        1. Enable `Projects`
     2. `Moderation options`
         1. Enable `Limit to users explicitly granted read or higher access` in `Code review limits
     3.  `Branches`
