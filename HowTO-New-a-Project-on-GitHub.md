@@ -14,3 +14,4 @@
                 1. Enable `Require linear history`
     4. `Tags`
         1. New rule for protected tags: `v*`
+3. Create a branch for development, e.g. `develop`.
